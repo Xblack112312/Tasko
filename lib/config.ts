@@ -1,6 +1,6 @@
 const config = {
     env: {
-        databaseUrl: process.env.Database_Url!,
+        databaseUrl: process.env.DATABASE_URL!,
         authsecret: process.env.AUTH_SECRET!,
         resendapi: process.env.RESEND_API_KEY!,
         google_client_id: process.env.GOOGLE_CLIENT_ID!,
