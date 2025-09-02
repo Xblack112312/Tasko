@@ -35,7 +35,7 @@ export async function POST(request: Request) {
     await newUser.save();
 
     await resend.emails.send({
-      from: "tasko@contactmohamed.online",
+      from: "Tasko Team <tasko@contactmohamed.online>",
       to: email,
       subject: `Welcome ${name} To Tasko.`,
       react: WelcomeEmail({ userFirstname: name }),

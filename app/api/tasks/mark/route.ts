@@ -34,7 +34,7 @@ export async function POST(request: Request) {
 
     if (value) {
       await resend.emails.send({
-        from: "tasko@contactmohamed.online",
+        from: "Tasko Teaqm <tasko@contactmohamed.online>",
         to: email,
         subject: `🎯 Good job ${username}! You completed a task.`,
         react: TaskCompletedEmail({
